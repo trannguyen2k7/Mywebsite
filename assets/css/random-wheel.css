@@ -1,0 +1,352 @@
+.logo{
+    margin-bottom: 30px;
+}
+
+.navbar{
+    background-color: #B8860B;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.link {
+    display: flex;
+    gap: 30px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 180px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 12px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+     font-size: 25px;
+}
+
+.navbar .dropdown-content a {
+    color: black;
+}
+
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+.wheel-container {
+    position: relative;
+    width: min(400px, 90vw);
+    aspect-ratio: 1;
+    margin: 60px auto 40px;
+    padding: 10px;
+    box-sizing: border-box;
+
+   
+    
+}
+
+.pointer {
+    position: absolute;
+    top: -42px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-size: 42px;
+    line-height: 1;
+
+    z-index: 10;
+
+    filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.2));
+}
+.pointer::before {
+    content: "👇"
+}
+
+#wheelCanvas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+#resultBox {
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+#resultBox h2 {
+    color: #B8860B;
+    text-align: center;
+}
+
+#resultBox table {
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+#resultBox th, td {
+    text-align: center;
+    font-size: 30px;
+}
+
+.random-wheel {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.tool-header {
+   text-align: center;
+   margin-bottom: 40px;
+}
+
+.tool-header h1 {
+    font-size: 36px;
+    color: #B8860B;
+    margin-bottom: 12px;
+
+
+}
+
+.tool-header p {
+  font-size: 20px;
+  color: #666;
+}
+
+.wheel-input {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.wheel-input label {
+    font-size: 21px;
+    font-weight: bold;
+    color: #333;
+}
+
+.wheel-input textarea {
+  width: 100%;
+  min-height: 180px;
+  padding: 18px;
+  box-sizing: border-box;
+
+   font-size: 18px;
+   font-family: inherit;
+   line-height: 1.6;
+
+   border: 1px solid #ccc;
+   border-radius: 12px;
+   resize: vertical;
+   outline: none;
+   transition: 0.2s;
+}
+
+.wheel-input textarea:focus {
+    border-color: #B8860B;
+    box-shadow: 0 0 5px rgba(184, 134, 11, 0.25);
+}
+
+#confirmButton {
+    align-self: flex-end;
+    padding: 12px 35px;
+    background-color: #B8860B;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#confirmButton:hover {
+    background-color: #966d08;
+}
+
+#spinButton {
+    display: block;
+    margin: 25px auto 0;
+    padding: 14px 40px;
+
+    background-color: #B8860B;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#spinButton:hover {
+    background-color: #966d08;
+    transform: translateY(-2px);
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+}
+
+
+.related-tools {
+    text-align: center;
+    padding: 50px 30px;
+}
+
+.related-tools h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.related-description {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.related-tools .tools-container {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 30px;
+max-width: 650px;
+margin: auto;
+}
+
+
+.related-tools .tool-card {
+    text-decoration: none;
+    color: black;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.related-tools .tool-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.related-tools .tool-card h3 {
+    font-size: 22px;
+}
+
+.related-tools .tool-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+@media (max-width: 600px){
+    .related-tools {
+        padding: 40px 20px;
+    }
+
+    .related-tools .tools-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .related-tools .tool-card {
+        padding: 12px;
+    }
+
+    .related-tools .tool-card img {
+        height: 120px;
+    }
+
+    .related-tools .tool-card h3 {
+        font-size: 17px;
+    }
+}
+
+
+.footer {
+    background: #3D3425;
+    color: white;
+    padding: 50px 30px 20px;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+}
+
+.footer h2 {
+    color: #FFD36A;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.footer h3 {
+    color: #FFD36A;
+    margin-bottom: 18px;
+}
+
+
+.footer p, 
+.footer a {
+    color: #E8E1D5;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.footer a {
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+.footer a:hover {
+    color: #FFD36A;
+}
+
+.footer-bottom {
+    max-width: 1100px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #665B49;
+    text-align: center;
+}
+
+@media (max-width: 768px){
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+
+    }
+}
