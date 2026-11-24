@@ -6,35 +6,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>Unit Converter - NTools</title>
+    <title>Unit Converter - TCNTools</title>
     <link rel="stylesheet" href="../assets/css/unit-converter.css">
 </head>
 
 <body>
 
-    <div class="logo">
-        <img src="../assets/images/logo.png" alt="Ntools Logo">
-    </div>
+    <header>
+        <div class="header-top">
 
 
-    <nav class="navbar">
-        <div class="link">
-            <a href="../index.html">Trang Chủ</a>
-            <div class="dropdown">
-                <a href="">Công cụ</a>
-                <div class="dropdown-content">
-                    <a href="date-counter.html">Đếm Ngày</a>
-                    <a href="unit-converter.html">Đổi đơn vị</a>
-                    <a href="random-wheel.html">Vòng quay ngẫu nhiên</a>
-                </div>
+            <div class="logo">
+                <a href="../index.html"></a>
+                <img src="../assets/images/logo.png" alt="Ntools Logo">
             </div>
-            <a href="../tools/date-counter.html">Đếm ngày</a>
-            <a href="../tools/random-wheel.html">Vòng quay ngẫu nhiên</a>
-            <a href="../tools/unit-converter.html">Chuyển đổi đơn vị</a>
 
-            <a href="../introduce.html">Giới thiệu</a>
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Nhập công cụ bạn muốn tìm kiếm..."
+                        autocomplete="off">
+                    <button type="button" id="searchButton">
+                        🔎
+                    </button>
+                </div>
+                <div class="search-suggestions" id="searchSuggestions"></div>
+            </div>
         </div>
-    </nav>
+
+
+        <nav class="navbar">
+            <div class="link">
+
+                <a href="../index.html">Trang Chủ</a>
+                <div class="dropdown">
+                    <button class="dropdown-toggle" type="button">
+                        Công cụ
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="../tools/date-counter.html">Đếm Ngày</a>
+                        <a href="../tools/unit-converter.html">Đổi đơn vị</a>
+                        <a href="../tools/random-wheel.html">Vòng quay ngẫu nhiên</a>
+                    </div>
+                </div>
+                <a href="../tools/date-counter.html">Đếm ngày</a>
+                <a href="../tools/random-wheel.html">Vòng quay ngẫu nhiên</a>
+                <a href="../tools/unit-converter.html">Chuyển đổi đơn vị</a>
+                <a href="../introduce.html">Giới thiệu</a>
+            </div>
+        </nav>
+    </header>
 
 
     <main>
@@ -174,32 +194,34 @@
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <h2>NTalon</h2>
+                <h2>TCNTools</h2>
                 <p>Công cụ trực tuyến hữu ích, đơn giản và chính xác</p>
 
             </div>
 
             <div class="footer-links">
                 <h3>Khám phá</h3>
-                <a href="index.html">Trang chủ</a>
-                <a href="#tools">Công cụ</a>
-                <a href="about.html">Giới thiệu</a>
+                <a href="../index.html">Trang chủ</a>
+                <a href="../index.html#tools">Công cụ</a>
+                <a href="../introduce.html">Giới thiệu</a>
             </div>
 
             <div class="footer-contact">
                 <h3>Liên hệ</h3>
-                <p>Email: contact@yourdomain.com</p>
+                <p>Email: tranchinguyenforwork@gmail.com</p>
 
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>© 2026 NTalon. All rights reserved.</p>
+            <p>© 2026 TCNTools. All rights reserved.</p>
         </div>
 
 
 
         <script src="../assets/js/unit-converter.js"></script>
+        <script src="../assets/js/search-tools.js"></script>
+        <script src="../assets/js/dropdown.js"></script>
 </body>
 
 

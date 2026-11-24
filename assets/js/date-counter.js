@@ -24,7 +24,7 @@ function calculateDays() {
   const start = startPicker.selectedDates[0];
   const end = endPicker.selectedDates[0];
   const difference = end - start;
-  const result = difference / (1000 * 60 * 60 * 24);
+  const result = Math.round(difference / (1000 * 60 * 60 * 24));
   resultElement.textContent = result;
 }
 

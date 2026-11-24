@@ -26,7 +26,19 @@ const conversionRates = {
 
 
 function calculate() {
+
+    if (valueUnit.value.trim() === ""){
+        resultUnit.value = "";
+        return;
+    }
+
+
     const value = Number(valueUnit.value);
+    if (value < 0) {
+       resultUnit.value = "Vui lòng nhập số lớn hơn hoặc bằng 0";
+       return;
+    }
+
     const from = fromUnit.value;
     const to = toUnit.value;
 
@@ -67,7 +79,19 @@ const massRates = {
 
 
 function calculateMass() {
+
+    if (massValue.value.trim() === ""){
+       massResult.value = "";
+       return;
+    }
     const valueMass = Number(massValue.value);
+
+    if (valueMass < 0) {
+       massResult.value = "Vui lòng nhập số lớn hơn hoặc bằng 0";
+       return;
+    }
+
+
     const massFrom = fromMass.value;
     const massTo = toMass.value;
 
@@ -104,6 +128,10 @@ function calculateTemperature() {
     const value = Number(temperatureValue.value);
     const from = fromTemperature.value;
     const to = toTemperature.value;
+    if (from === "kelvin" && value < 0) {
+        temperatureResult.value = "Kelvin không thể âm";
+        return;
+    }
     let result;
 
     if (from === "celsius" && to === "fahrenheit") {
@@ -149,8 +177,6 @@ const volumeRates = {
 
 
 
-
-
 function calculateVolume() {
     if (volumeValue.value.trim() === "") {
         volumeResult.value = "";
@@ -158,6 +184,12 @@ function calculateVolume() {
     }
 
     const value = Number(volumeValue.value);
+
+    if (value < 0) {
+        volumeResult.value = "Vui lòng nhập số lớn hơn hoặc bằng 0";
+        return;
+    }
+
     const from = fromVolume.value;
     const to = toVolume.value;
 
